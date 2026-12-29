@@ -10,9 +10,9 @@
   --dot: rgba(24,24,27,.14);
 
   /* Primary accent */
-  --accent: #1B2B80;
-  --accent-hover: #263DA8;
-  --accent-soft: #E5E9FA;
+  --accent: #818CF8;
+  --accent-hover: #A5B4FC;
+  --accent-soft: #252B49;
   --accent-contrast: #FFFFFF;
 }
 
@@ -116,17 +116,18 @@ body {
   }
 }
 
-/* Download buttons: white text in both themes */
+/* Download button text - Light mode */
 .btn.download-button,
 .btn-primary.download-button {
+  color: #18181B !important;
+}
+
+/* Download button text - Dark mode */
+:root[data-theme="dark"] .btn.download-button,
+:root[data-theme="dark"] .btn-primary.download-button {
   color: #FFFFFF !important;
 }
 
-@media (prefers-reduced-motion: reduce) {
-  html {
-    scroll-behavior: auto;
-  }
-}
 /* Social icons - Light mode */
 .social-icon {
   color: #18181B;
@@ -139,7 +140,13 @@ body {
   filter: brightness(0) invert(1);
 }
 
-/* White icons on hover */
+/* Social icons - White on hover */
 .social-icon:hover {
   color: #FFFFFF;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
 }
