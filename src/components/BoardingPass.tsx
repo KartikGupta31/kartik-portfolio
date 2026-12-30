@@ -197,14 +197,14 @@ export default function BoardingPass() {
                 </div>
 
                 <div className="flex w-full items-center justify-center gap-3">
-                  <div className="flex h-28 w-10 items-center justify-center">
-                    <Barcode value="KK2026-01A" className="h-10 w-28 shrink-0 rotate-90" />
+                  <div className="flex w-10 shrink-0 items-center justify-center self-stretch [container-type:size]">
+                    <Barcode value="KK2026-08A" className="h-10 w-[100cqh] shrink-0 rotate-90" />
                   </div>
 
-                  <div className="bg-white p-2">
+                  <div className="w-44 min-w-0 bg-white p-2">
                     <QRCodeSVG
                       value="https://raw.githubusercontent.com/KartikGupta31/resume/main/resume.pdf"
-                      size={96}
+                      size={160} className="h-auto w-full"
                       title="Resume PDF"
                     />
                   </div>
